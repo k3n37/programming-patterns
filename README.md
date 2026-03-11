@@ -9,7 +9,7 @@ This repo captures reusable programming patterns that show up across the rest of
 ## Role in the ecosystem
 
 - Provides implementation references for `forge`
-- Influences module design in `orbit` and `saas-platform`
+- Influences module design in `orbit` and `summit`
 - Complements algorithmic repos with architecture-at-code-level patterns
 
 ## Status
@@ -47,7 +47,7 @@ npm run typecheck
 
 - `forge`
 - `orbit`
-- `saas-platform`
+- `summit`
 
 ## Future direction
 
