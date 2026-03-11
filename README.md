@@ -1,4 +1,4 @@
-# programming-patterns
+# craft
 
 Curated implementation patterns for maintainable TypeScript services and applications.
 
@@ -8,8 +8,8 @@ This repo captures reusable programming patterns that show up across the rest of
 
 ## Role in the ecosystem
 
-- Provides implementation references for `service-template`
-- Influences module design in `master-platform` and `saas-platform`
+- Provides implementation references for `forge`
+- Influences module design in `orbit` and `saas-platform`
 - Complements algorithmic repos with architecture-at-code-level patterns
 
 ## Status
@@ -24,7 +24,7 @@ Starter reference repo with one real pattern and clear expansion path.
 ## Structure
 
 ```text
-programming-patterns/
+craft/
 ├── docs/
 │   └── catalog.md
 ├── src/
@@ -45,8 +45,8 @@ npm run typecheck
 
 ## Related repositories
 
-- `service-template`
-- `master-platform`
+- `forge`
+- `orbit`
 - `saas-platform`
 
 ## Future direction
